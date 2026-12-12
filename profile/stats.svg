@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Rennan de Oliveira Cardoso&#39;s GitHub Stats, Rank: B+</title>
-        <desc id="descId">Total Commits  : 1946, Total PRs: 313, Total PRs Merged: 302, Merged PRs Percentage: 96.49, Total PRs Reviewed: 21, Total Issues: 262</desc>
+        <desc id="descId">Total Commits  : 3055, Total PRs: 375, Total PRs Merged: 355, Merged PRs Percentage: 94.67, Total PRs Reviewed: 20, Total Issues: 301</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -74,7 +74,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 112.89343832174197;
+        stroke-dashoffset: 106.58575621807186;
       }
     }
   
@@ -145,7 +145,7 @@
 @media (prefers-reduced-motion: reduce) {
   .rank-circle {
     animation: none !important;
-    stroke-dashoffset: 112.89343832174197 !important;
+    stroke-dashoffset: 106.58575621807186 !important;
     opacity: 0.85 !important;
   }
   .rank-glyph-outline, .rank-suffix-outline {
@@ -219,7 +219,7 @@
         x="224.01"
         y="12.5"
         data-testid="commits"
-      >1946</text>
+      >3055</text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
@@ -234,7 +234,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >313</text>
+      >375</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -249,7 +249,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged"
-      >302</text>
+      >355</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -264,7 +264,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged_percentage"
-      >96.49 %</text>
+      >94.67 %</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
@@ -279,7 +279,7 @@
         x="224.01"
         y="12.5"
         data-testid="reviews"
-      >21</text>
+      >20</text>
     </g>
   </g><g transform="translate(0, 125)">
     <g class="stagger" style="animation-delay: 1200ms" transform="translate(25, 0)">
@@ -294,7 +294,7 @@
         x="224.01"
         y="12.5"
         data-testid="issues"
-      >262</text>
+      >301</text>
     </g>
   </g>
     </svg>
