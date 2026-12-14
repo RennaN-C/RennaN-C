@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Rennan de Oliveira Cardoso&#39;s GitHub Stats, Rank: B+</title>
-        <desc id="descId">Total Commits  : 3055, Total PRs: 375, Total PRs Merged: 355, Merged PRs Percentage: 94.67, Total PRs Reviewed: 20, Total Issues: 301</desc>
+        <desc id="descId">Total Commits  : 3056, Total PRs: 377, Total PRs Merged: 355, Merged PRs Percentage: 94.16, Total PRs Reviewed: 20, Total Issues: 301</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -74,7 +74,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 106.58575621807186;
+        stroke-dashoffset: 106.5727724007524;
       }
     }
   
@@ -145,7 +145,7 @@
 @media (prefers-reduced-motion: reduce) {
   .rank-circle {
     animation: none !important;
-    stroke-dashoffset: 106.58575621807186 !important;
+    stroke-dashoffset: 106.5727724007524 !important;
     opacity: 0.85 !important;
   }
   .rank-glyph-outline, .rank-suffix-outline {
@@ -219,7 +219,7 @@
         x="224.01"
         y="12.5"
         data-testid="commits"
-      >3055</text>
+      >3056</text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
@@ -234,7 +234,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >375</text>
+      >377</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -264,7 +264,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged_percentage"
-      >94.67 %</text>
+      >94.16 %</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
