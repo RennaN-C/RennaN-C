@@ -56,7 +56,7 @@
 - <img src="./assets/icons/graduation-cap.svg" width="18" height="18" alt="" /> Estudante de **Engenharia de Software**
 - <img src="./assets/icons/code-xml.svg" width="18" height="18" alt="" /> Foco em desenvolvimento **Back-End, APIs e bancos de dados**
 - <img src="./assets/icons/network.svg" width="18" height="18" alt="" /> Interesse em **arquitetura, organização e qualidade de software**
-- <img src="./assets/icons/layers.svg" width="18" height="18" alt="" /> Experiência com **desenvolvimento e manutenção de sistemas empresariais**
+- <img src="./assets/icons/layers.svg" width="18" height="18" alt="" /> Experiência com **desenvolvimento e manutenção de sistemas empresariais, aplicações web e integrações com Android**
 - <img src="./assets/icons/calendar-check.svg" width="18" height="18" alt="" /> Formação prevista para **2027**
 
 <br>
@@ -70,6 +70,8 @@
   <img src="https://img.shields.io/badge/JavaScript-101820?style=for-the-badge&logo=javascript&logoColor=FFFFFF" />
   <img src="https://img.shields.io/badge/TypeScript-101820?style=for-the-badge&logo=typescript&logoColor=58A6FF" />
   <img src="https://img.shields.io/badge/Delphi-101820?style=for-the-badge&logo=delphi&logoColor=FFFFFF" />
+  <img src="https://img.shields.io/badge/C%23-101820?style=for-the-badge&logoColor=58A6FF" />
+  <img src="https://img.shields.io/badge/Java-101820?style=for-the-badge&logo=openjdk&logoColor=FFFFFF" />
   <img src="https://img.shields.io/badge/SQL-101820?style=for-the-badge" />
 </p>
 
@@ -79,14 +81,24 @@
   <img src="https://img.shields.io/badge/FastAPI-101820?style=for-the-badge&logo=fastapi&logoColor=67E8F9" />
   <img src="https://img.shields.io/badge/Node.js-101820?style=for-the-badge&logo=nodedotjs&logoColor=FFFFFF" />
   <img src="https://img.shields.io/badge/Express.js-101820?style=for-the-badge&logo=express&logoColor=FFFFFF" />
+  <img src="https://img.shields.io/badge/.NET-101820?style=for-the-badge&logo=dotnet&logoColor=67E8F9" />
+  <img src="https://img.shields.io/badge/Horse-101820?style=for-the-badge&logoColor=FFFFFF" />
 </p>
 
 ### Front-End
 
 <p align="left">
   <img src="https://img.shields.io/badge/React-101820?style=for-the-badge&logo=react&logoColor=67E8F9" />
+  <img src="https://img.shields.io/badge/Angular-101820?style=for-the-badge&logo=angular&logoColor=58A6FF" />
+  <img src="https://img.shields.io/badge/Next.js-101820?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF" />
   <img src="https://img.shields.io/badge/HTML5-101820?style=for-the-badge&logo=html5&logoColor=FFFFFF" />
   <img src="https://img.shields.io/badge/CSS3-101820?style=for-the-badge&logo=css&logoColor=FFFFFF" />
+</p>
+
+### Mobile
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Android-101820?style=for-the-badge&logo=android&logoColor=67E8F9" />
 </p>
 
 ### Banco de Dados
@@ -100,6 +112,7 @@
 <p align="left">
   <img src="https://img.shields.io/badge/Git-101820?style=for-the-badge&logo=git&logoColor=FFFFFF" />
   <img src="https://img.shields.io/badge/GitHub-101820?style=for-the-badge&logo=github&logoColor=58A6FF" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-101820?style=for-the-badge&logo=githubactions&logoColor=67E8F9" />
   <img src="https://img.shields.io/badge/Docker-101820?style=for-the-badge&logo=docker&logoColor=58A6FF" />
   <img src="https://img.shields.io/badge/VS_Code-101820?style=for-the-badge&logo=visualstudiocode&logoColor=FFFFFF" />
 </p>
